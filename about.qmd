@@ -1,0 +1,42 @@
+---
+title: "About"
+---
+
+## Biography
+
+I am a mathematics graduate from the **Universitat Autònoma de Barcelona (UAB)** and am currently pursuing the **Master 2 in Statistics, Finance and Actuarial Science (SFA) at ENSAE Paris**.
+
+My training combines a mathematical foundation with advanced studies in probability, statistics, stochastic modelling and financial mathematics. I am particularly interested in understanding the mathematical foundations of statistical and stochastic models, as well as their applications.
+
+## Academic interests
+
+My main interests currently lie in:
+
+- **Probability and stochastic processes:** stochastic models, martingales and continuous-time processes.
+- **Stochastic analysis:** stochastic calculus and its mathematical foundations.
+- **Statistical inference:** likelihood-based methods, Bayesian methods and Monte Carlo algorithms.
+- **Mathematical finance:** stochastic models and their applications to financial problems.
+
+These interests are evolving as I deepen my studies and gain research experience.
+
+## Education
+
+### ENSAE Paris — M2 Statistics, Finance and Actuarial Science
+
+*Paris, France*
+
+Advanced master's-level training in statistics, probability, finance and actuarial science.
+
+### Universitat Autònoma de Barcelona — Degree in Mathematics
+
+*Barcelona, Spain*
+
+Undergraduate training in mathematics.
+
+## Technical interests and tools
+
+Add only tools and programming languages you can confidently use. Possible categories to complete:
+
+- **Programming:** Python, R, [add others].
+- **Mathematics:** probability, statistics, stochastic processes, optimisation.
+- **Typesetting:** LaTeX.

@@ -1,0 +1,1 @@
+Place your CV PDF and final project reports in this folder. Update the links in the .qmd pages.

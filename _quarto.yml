@@ -1,0 +1,47 @@
+project:
+  type: website
+
+website:
+  title: "Tomàs Planelles Alonso"
+  description: "Description"
+  site-url: "https://tomasplanellesalonso.github.io"
+  navbar:
+    background: light
+    foreground: dark
+    title: "Tomàs PLanelles Alonso"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects/index.qmd
+        text: Projects
+      - href: research/index.qmd
+        text: Research
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/tomasplanellesalonso
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/YOUR-LINKEDIN/
+        aria-label: LinkedIn
+  page-footer:
+    left: "© 2026 Tomàs Planelles Alonso"
+    right: "tplanellesa@gmail.com"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-location: right
+    number-sections: false
+    smooth-scroll: true
+    code-copy: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto

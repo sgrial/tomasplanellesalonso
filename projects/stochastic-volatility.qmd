@@ -1,0 +1,60 @@
+---
+title: "Multivariate Stochastic Volatility Models"
+subtitle: "Sequential Monte Carlo methods and parameter estimation"
+---
+
+## Overview
+
+This project studies parameter estimation in a multivariate stochastic volatility model. The work is framed as a latent-state inference problem: the volatility process is not observed directly, and inference must be performed from the observed data.
+
+The project was developed in the context of the **Hidden Markov Models and Sequential Monte Carlo methods** course at ENSAE.
+
+## Objectives
+
+The main objectives are:
+
+1. Implement a bootstrap particle filter for the model.
+2. Understand and implement iterated filtering for parameter estimation on simulated data.
+3. Apply the iterated filtering procedure to the real dataset considered in the reference paper.
+4. Compare iterated filtering with another estimation approach.
+
+## Mathematical and computational methods
+
+The project involves:
+
+- State-space modelling and latent stochastic processes.
+- Bootstrap particle filtering.
+- Sequential Monte Carlo methods.
+- Iterated filtering for likelihood-based parameter estimation.
+- Repeated algorithm runs to assess numerical variability and robustness.
+
+## Model parameters
+
+The model implementation uses a nine-parameter specification:
+
+\[
+(\mu_1,\phi_1,\sigma_1,\mu_2,\phi_2,\sigma_2,
+\mu_{21},\phi_{21},\sigma_{21}).
+\]
+
+The parameterisation and transformations are checked to preserve stationarity constraints for autoregressive coefficients and positivity constraints for scale parameters.
+
+## Results
+
+Add your final numerical results here, including:
+
+- Parameter estimates and comparison with known simulated values.
+- Particle-filter diagnostics.
+- Variability across repeated runs.
+- Comparison between estimation methods.
+- Results on the real dataset.
+
+## Resources
+
+- **Report:** add the final PDF to `files/` and link it here.
+- **Code:** add the GitHub repository URL here.
+- **Reference paper:** add the bibliographic reference and link.
+
+---
+
+*This page is a project description, not a claim of publication. Update it once the project and report are finalised.*

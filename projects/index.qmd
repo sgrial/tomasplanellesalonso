@@ -1,0 +1,23 @@
+---
+title: "Projects"
+---
+
+This page collects selected academic and technical projects. Each project page describes the problem, mathematical or statistical background, methodology and results.
+
+## Selected projects
+
+### [Multivariate stochastic volatility models](stochastic-volatility.qmd)
+
+Parameter estimation in a multivariate stochastic volatility model using sequential Monte Carlo methods and iterated filtering.
+
+**Keywords:** Hidden Markov models · Particle filters · Iterated filtering · Parameter estimation
+
+### [Statistical learning — MAGIC Gamma Telescope](statistical-learning.qmd)
+
+A supervised learning study based on the MAGIC Gamma Telescope dataset, focusing on classification and model assessment.
+
+**Keywords:** Statistical learning · Classification · Model evaluation
+
+---
+
+*Project reports, code repositories and presentations will be linked here once the final versions are ready.*

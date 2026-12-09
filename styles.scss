@@ -1,0 +1,73 @@
+/* Academic homepage: restrained typography, generous whitespace, subtle blue accents. */
+
+$primary: #234a70;
+$body-color: #263445;
+$link-color: #234a70;
+
+.navbar {
+  border-bottom: 1px solid #e8edf2;
+}
+
+.navbar-brand {
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.hero {
+  padding: 2.4rem 0 2.8rem 0;
+  max-width: 850px;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.12;
+  margin-bottom: 1.2rem;
+}
+
+.hero p {
+  font-size: 1.12rem;
+  line-height: 1.8;
+  max-width: 760px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin: 1.2rem 0 2rem 0;
+}
+
+.project-card {
+  border: 1px solid #e5eaf0;
+  border-radius: 8px;
+  padding: 1.25rem 1.35rem;
+  background: #fff;
+}
+
+.project-card h3 {
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+
+.project-card p {
+  line-height: 1.65;
+}
+
+#quarto-content {
+  line-height: 1.75;
+}
+
+blockquote {
+  color: #536273;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 1.2rem;
+  }
+}
