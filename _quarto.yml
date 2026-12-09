@@ -16,10 +16,10 @@ website:
         text: Projects
     right:
       - icon: github
-        href: https://github.com/tomasplanellesalonso
+        href: https://github.com/sgrial
         aria-label: GitHub
       - icon: linkedin
-        href: https://www.linkedin.com/in/YOUR-LINKEDIN/
+        href: https://www.linkedin.com/in/tomàs-planelles-alonso-85a015377/
         aria-label: LinkedIn
   page-footer:
     left: "© 2026 Tomàs Planelles Alonso"
