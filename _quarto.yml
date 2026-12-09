@@ -10,8 +10,6 @@ website:
     foreground: dark
     title: "Tomàs Planelles Alonso"
     left:
-      - href: index.qmd
-        text: Home
       - href: about.qmd
         text: About
       - href: projects/index.qmd
