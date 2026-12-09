@@ -7,7 +7,7 @@ Mathematics graduate at UAB with strong foundations in logic, probability and sp
 ## Biography
 
 Mathematics have always been a part of my life. However, I did not know exactly what they were until I started my university studies. Throughout my four-year bachelor’s degree in Mathematics at Universitat Autònoma de Barcelona, I have developed a strong mathematical foundation in
-key theories such as Loigic, Probability Theory, Statistics, Stochastic Calculus, Machine Learning, Optimization & Scientific Programming, and PDEs.
+key theories such as Logic, Probability Theory, Statistics, Stochastic Calculus, Machine Learning, Optimization & Scientific Programming, and PDEs.
 However my curiosity for learning encouraged me to take part in some extracurricular courses: In my first years, I attended the Barcelona Lean Seminar on Lean
 formalization, which was a good first introduction to computational thinking. Later on, I participated three consecutive years in the SMMC competition, where I improved my problem-solving skills and realized the importance of Applied Mathematics. Simultaneously, by working as an accountant, I developed a strong interest in finance and economics which led me to Mathematical Finance, where the rigorous mathematical theories model the financial field. That is why I am currently coursing the Master 2 - Statistics, Finance and Actuarial Science program at IP-Paris, ENSAE.
 
@@ -30,8 +30,6 @@ Advanced master's-level training in statistics, probability, finance and actuari
 Undergraduate training in mathematics. Bachelor’s Degree Extraordinary Award, second best GPA 9.39/10.
 
 ## Skills
-
-Add only tools and programming languages you can confidently use. Possible categories to complete:
 
 - **Programming:** Python, SageMath, LATEX, C (basic), R & Lean.
 - **Mathematics:** probability, stochastic calculus & logic.
