@@ -13,14 +13,7 @@ formalization, which was a good first introduction to computational thinking. La
 
 ## Academic interests
 
-My main interests currently lie in:
-
-- **Probability and stochastic processes:** stochastic models, martingales and continuous-time processes.
-- **Stochastic analysis:** stochastic calculus and its mathematical foundations.
-- **Statistical inference:** likelihood-based methods, Bayesian methods and Monte Carlo algorithms.
-- **Mathematical finance:** stochastic models and their applications to financial problems.
-
-These interests are evolving as I deepen my studies and gain research experience.
+I am currently looking for a PhD position in mathematical finance, specifically stochastic calculus applied to finance.
 
 ## Education
 
@@ -34,9 +27,9 @@ Advanced master's-level training in statistics, probability, finance and actuari
 
 *Barcelona, Spain*
 
-Undergraduate training in mathematics. Bachelor’s Degree Extraordinary Award, second best GPA
+Undergraduate training in mathematics. Bachelor’s Degree Extraordinary Award, second best GPA 9.39/10.
 
-## Technical interests and tools
+## Skills
 
 Add only tools and programming languages you can confidently use. Possible categories to complete:
 

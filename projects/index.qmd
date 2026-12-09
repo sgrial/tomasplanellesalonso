@@ -4,14 +4,21 @@ title: "Research and Modelling Projects"
 
 ## Research Projects
 
+### [Internal Language of Cartesian Closed Categories](internal-logic.qmd)
+
+Final degree thesis with tutor Xavier Xarles Ribas with a grade of 9.9/10 achiveing first class honors.
+
+**Keywords:** Cartesian Closed Categories, Internal Language, Topos, Category Theory.
+
 
 ## Modelling projects
 
-### [](stochastic-volatility.qmd)
+### [Deep Sequence Models in Commodity Markets](deepseq-models.qmd)
 
-Brief description
+The project was developed in the context of the **Machine Learning for Portfolio Management** course at ENSAE.
+ 
 
-**Keywords:** 
+**Keywords:** LSTM, Commodity Markets.
 
 ---
 

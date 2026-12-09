@@ -1,0 +1,12 @@
+---
+title: "Deep Sequence Models in Commodity Markets"
+subtitle: "Machine Learning for Portfolio Management"
+---
+
+## Overview
+
+We evaluate whether a compact, regularized Long Short-Term Memory (LSTM) network can improve the net Sharpe ratio (after transaction costs) of a time-series momentum strategy across five liquid commodity ETFs compared to Simple Momentum, RidgeCV, and LightGBM within the skfin walk-forward Mean-Variance framework. Our empirical setup builds on five core papers: time-series momentum across 1- to 12-month horizons (Moskowitz et al., 2012), deep sequence models for time-series momentum (Lim et al., 2019), machine learning return prediction with Huber loss and multi-seed neural network ensembling (Gu et al., 2020), dynamic portfolio optimization under quadratic transaction costs (Gârleanu & Pedersen, 2013), and autocorrelation-consistent (HAC) Sharpe ratio inference (Lo, 2002).
+
+**Code:** [GitHub repo](https://github.com/gabegagster/commodity_lstm_trading)
+
+---
