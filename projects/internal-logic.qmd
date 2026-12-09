@@ -7,4 +7,4 @@ subtitle: "Final Degree Thesis"
 
 In this essay, we demonstrate in full detail the relationship between the internal language of cartesian closed categories and simply-typed $\lambda$-calculus, first introducing the definitions of category and $\lambda_\times$-theory following the exposition of Andrej and Lambek. In order to make the relationship explicit, we construct the syntactic category and the internal language along with an important equivalence of categories. Finally, with the ideas of Lawvere and relying on the equivalence, we prove the generalized Cantor theorem for any Lawvere-Tierney's elementary topos.
 
-**Report:** [Internal Language of Cartesian Closed Categories](../files/internal.pdf){.btn .btn-primary}
+**Report:** [Internal Language of Cartesian Closed Categories](files/internal.pdf){.btn .btn-primary}
