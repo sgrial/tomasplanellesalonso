@@ -46,7 +46,7 @@ Add only tools and programming languages you can confidently use. Possible categ
 
 ## Curriculum Vitae
 
-[Download my CV (PDF)](files/CV_Tomàs_Planelles.pdf){.btn .btn-primary}
+[Download my CV (PDF)](files/CV.pdf){.btn .btn-primary}
 
 ## Contact
 
