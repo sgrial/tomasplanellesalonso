@@ -4,7 +4,7 @@ project:
 website:
   title: "Tomàs Planelles Alonso"
   description: "Description"
-  site-url: "https://tomasplanellesalonso.github.io"
+  site-url: "https://sgrial.github.io/tomasplanellesalonso/"
   navbar:
     background: light
     foreground: dark
