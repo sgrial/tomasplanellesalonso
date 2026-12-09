@@ -1,8 +1,14 @@
-/* Academic homepage: restrained typography, generous whitespace, subtle blue accents. */
+
+/*-- scss:defaults --*/
 
 $primary: #234a70;
 $body-color: #263445;
 $link-color: #234a70;
+
+/*-- scss:rules --*/
+
+/* Academic homepage: restrained typography,
+   generous whitespace and subtle blue accents. */
 
 .navbar {
   border-bottom: 1px solid #e8edf2;
@@ -37,7 +43,10 @@ h1, h2, h3 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(260px, 1fr)
+  );
   gap: 1.2rem;
   margin: 1.2rem 0 2rem 0;
 }
