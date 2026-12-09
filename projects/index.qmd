@@ -1,5 +1,5 @@
 ---
-title: "Research and Modelling Projects"
+title: "Research and Modeling Projects"
 ---
 
 ## Research Projects
@@ -11,7 +11,7 @@ Final degree thesis with tutor Xavier Xarles Ribas with a grade of 9.9/10 achive
 **Keywords:** Cartesian Closed Categories, Internal Language, Topos, Category Theory.
 
 
-## Modelling projects
+## Modeling projects
 
 ### [Deep Sequence Models in Commodity Markets](deepseq-models.qmd)
 
