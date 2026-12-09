@@ -14,10 +14,6 @@ website:
         text: About
       - href: projects/index.qmd
         text: Projects
-      - href: research/index.qmd
-        text: Research
-      - href: cv.qmd
-        text: CV
     right:
       - icon: github
         href: https://github.com/tomasplanellesalonso

@@ -24,13 +24,13 @@ These interests are evolving as I deepen my studies and gain research experience
 
 ## Education
 
-### ENSAE Paris — M2 Statistics, Finance and Actuarial Science
+#### ENSAE Paris — M2 Statistics, Finance and Actuarial Science
 
 *Paris, France*
 
 Advanced master's-level training in statistics, probability, finance and actuarial science.
 
-### Universitat Autònoma de Barcelona — Degree in Mathematics
+#### Universitat Autònoma de Barcelona — Degree in Mathematics
 
 *Barcelona, Spain*
 
@@ -44,15 +44,14 @@ Add only tools and programming languages you can confidently use. Possible categ
 - **Mathematics:** probability, stochastic calculus & logic.
 - **Languages:** Catalan, Spanish, English & French (basic).
 
-## Current position
+## Curriculum Vitae
 
-**M2 Statistics, Finance and Actuarial Science (SFA)**  
-ENSAE Paris, Institut Polytechnique de Paris
+[Download my CV (PDF)](files/CV_Tomàs_Planelles.pdf){.btn .btn-primary}
 
 ## Contact
 
 I am happy to hear from students, researchers and professionals interested in mathematics and finance.
 
-- **Email:** `tplanellesa@example.com`
+- **Email:** `tplanellesa@gmail.com`
 - **GitHub:** [github.com/sgrial](https://github.com/sgrial)
-- **LinkedIn:** [Your LinkedIn profile](https://www.linkedin.com/in/tomàs-planelles-alonso-85a015377/)
+- **LinkedIn:** [Tomàs Planelles Alonso](https://www.linkedin.com/in/tomàs-planelles-alonso-85a015377/)
