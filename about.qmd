@@ -1,12 +1,15 @@
 ---
-title: "About"
+title: "Tomàs Planelles Alonso"
 ---
+
+Mathematics graduate at UAB with strong foundations in logic, probability and specializing in stochastic calculus for finance. I am currently exploring the world of Mathematical Finance at M2-SFA of IP-Paris and looking for a PhD in this sector.
 
 ## Biography
 
-I am a mathematics graduate from the **Universitat Autònoma de Barcelona (UAB)** and am currently pursuing the **Master 2 in Statistics, Finance and Actuarial Science (SFA) at ENSAE Paris**.
-
-My training combines a mathematical foundation with advanced studies in probability, statistics, stochastic modelling and financial mathematics. I am particularly interested in understanding the mathematical foundations of statistical and stochastic models, as well as their applications.
+Mathematics have always been a part of my life. However, I did not know exactly what they were until I started my university studies. Throughout my four-year bachelor’s degree in Mathematics at Universitat Autònoma de Barcelona, I have developed a strong mathematical foundation in
+key theories such as Loigic, Probability Theory, Statistics, Stochastic Calculus, Machine Learning, Optimization & Scientific Programming, and PDEs.
+However my curiosity for learning encouraged me to take part in some extracurricular courses: In my first years, I attended the Barcelona Lean Seminar on Lean
+formalization, which was a good first introduction to computational thinking. Later on, I participated three consecutive years in the SMMC competition, where I improved my problem-solving skills and realized the importance of Applied Mathematics. Simultaneously, by working as an accountant, I developed a strong interest in finance and economics which led me to Mathematical Finance, where the rigorous mathematical theories model the financial field. That is why I am currently coursing the Master 2 - Statistics, Finance and Actuarial Science program at IP-Paris, ENSAE.
 
 ## Academic interests
 
@@ -31,12 +34,25 @@ Advanced master's-level training in statistics, probability, finance and actuari
 
 *Barcelona, Spain*
 
-Undergraduate training in mathematics.
+Undergraduate training in mathematics. Bachelor’s Degree Extraordinary Award, second best GPA
 
 ## Technical interests and tools
 
 Add only tools and programming languages you can confidently use. Possible categories to complete:
 
-- **Programming:** Python, R, [add others].
-- **Mathematics:** probability, statistics, stochastic processes, optimisation.
-- **Typesetting:** LaTeX.
+- **Programming:** Python, SageMath, LATEX, C (basic), R & Lean.
+- **Mathematics:** probability, stochastic calculus & logic.
+- **Languages:** Catalan, Spanish, English & French (basic).
+
+## Current position
+
+**M2 Statistics, Finance and Actuarial Science (SFA)**  
+ENSAE Paris, Institut Polytechnique de Paris
+
+## Contact
+
+I am happy to hear from students, researchers and professionals interested in mathematics and finance.
+
+- **Email:** `tplanellesa@example.com`
+- **GitHub:** [github.com/sgrial](https://github.com/sgrial)
+- **LinkedIn:** [Your LinkedIn profile](https://www.linkedin.com/in/tomàs-planelles-alonso-85a015377/)
