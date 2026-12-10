@@ -10,15 +10,38 @@ Final degree thesis with tutor Xavier Xarles Ribas with a grade of 9.9/10 achive
 
 **Keywords:** Cartesian Closed Categories, Internal Language, Topos, Category Theory.
 
+### [On Cohen Structure Theorems](cohen.qmd)
+
+Draft notes on Completition of Noetherian Rings closely following Atiyah's book adding the necessary details.
+
+**Keywords:** Cohen Structure Theorems, Commutative Algebra, Witt Vectors, Modules, Ring Completion.
+
+### [Introduction to the Bateman-Horn Conjecture](bateman.qmd)
+
+Slides and video conference about the Bateman-Horn conjecture followed by a translation of the convergence proof of $C(f_1,\ldots,f_k)$ following S.L. Aletheia, L. Fukshansky i S.R. Garcia.
+
+**Keywords:** Bateman-Horn Conjecture, Proofs in Catalan.
+
+### [Solved Exercises of an Introductory Analysis Course](exssols.qmd)
+
+Solutions to the exercises proposed by Francesc Mañosas.
+
+**Keywords:** Analysis Exercises.
+
 
 ## Modeling projects
 
 ### [Deep Sequence Models in Commodity Markets](deepseq-models.qmd)
 
 The project was developed in the context of the **Machine Learning for Portfolio Management** course at ENSAE.
- 
 
 **Keywords:** LSTM, Commodity Markets.
+
+### [Cholesky Multivariate Stochastic Volatility](stoc-vol.qmd)
+
+The project was developed in the context of the **Hidden Markov Models and Sequential Monte-Carlo Methods** course at ENSAE.
+
+**Keywords:** Stochastic Volatility, Hidden Markov Models, Iterated Filtering.
 
 ---
 

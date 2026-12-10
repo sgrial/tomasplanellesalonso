@@ -1,0 +1,16 @@
+---
+title: "Solved Exercises of an Introductory Analysis Course"
+subtitle: "Funcions de Variable Real at UAB"
+---
+
+## Overview
+
+Aquest document és un recull de les possibles solucions de 246 dels 254 problemes proposats
+en els apunts del Manyoses —els 8 problemes que no he fet són de càlcul de volums, àrees
+i longituds, molt senzillets i innecessaris de solucionar—. Si detecteu algun error important
+podeu fer-m’ho saber a través del següent mail de contacte: 1669994@uab.cat. És important
+destacar que molt segurament hi hagi errors preneu-vos aquest document com una simple ajuda
+en cas de no saber fer els exercicis o, encara millor, proveu de trobar els errors —i fer-me’ls
+saber—.
+
+**Report:** [Solucionari Mañosas](/files/exssols.pdf){.btn .btn-primary}

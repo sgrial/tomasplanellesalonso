@@ -1,1 +1,0 @@
-Optional: add a profile image here and reference it from index.qmd or about.qmd.

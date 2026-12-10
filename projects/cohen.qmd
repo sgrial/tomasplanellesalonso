@@ -1,0 +1,10 @@
+---
+title: "On Cohen Structure Theorems"
+subtitle: "BIMR at CRM"
+---
+
+## Overview
+
+Unfinished notes introducing the notion of group completion and studying some invariant (or not) properties from a ring $A$ to its completion $\hat A$ in order to understand Cohen Structure Theorems. It remains to be explained Dimension Ring Theory and Witt Vectors.
+
+**Report:** [On Cohen Structure Theorems](/files/cohen.pdf){.btn .btn-primary}

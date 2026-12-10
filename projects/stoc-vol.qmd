@@ -1,0 +1,14 @@
+---
+title: " Cholesky Multivariate Stochastic Volatility"
+subtitle: "Hidden Markov Models and Sequential Monte-Carlo Methods"
+---
+
+## Overview
+
+We discuss a multivariate SV model estimating the parameters via iterated filtering comparing it with the results of Szczepocki, P. (2023). Estimation of the Cholesky Multivariate Stochastic
+Volatility Model Using Iterated Filtering. Econometrics. Ekonometria. Advances in Applied Data
+Analysis, 27(4), 44–58.
+
+**Code:** [GitHub repo](https://github.com/gabegagster/smc-stochastic-volatility)
+
+---
