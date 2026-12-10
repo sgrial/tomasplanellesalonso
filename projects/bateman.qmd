@@ -8,6 +8,7 @@ subtitle: "Aritmètica at UAB"
 Traducció i adaptació de la demostració de la convergència de la constant $C(f_1,\ldots,f_k)$ definida per un producte infinit sota les condicions de la conjectura de Bateman i Horn de S.L. Aletheia, L. Fukshansky i S.R. Garcia. 
 
 **Report:** 
+
 - [Translation of the Proof](/files/bateman.pdf){.btn .btn-primary}
 - [Video](/files/bateman-presentation.mp4){.btn .btn-primary}
 - [Slides](/files/slides-bateman.pdf){.btn .btn-primary}
